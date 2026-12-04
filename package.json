@@ -6,7 +6,7 @@
   ],
   "dependencies": {
     "@types/hast": "^3.0.0",
-    "hast-util-raw": "^9.0.0",
+    "hast-util-raw": "^9.2.1",
     "vfile": "^6.0.0"
   },
   "description": "rehype plugin to reparse the tree (and raw nodes)",
