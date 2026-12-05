@@ -52,7 +52,29 @@ A mix of *markdown* and <em>HTML</em>.
     )
   })
 
-  await t.test('tagfilter', async function () {
+  await t.test('should support `passThrough`', async function () {
+    const tree = /** @type {Root} */ (
+      /** @type {unknown} */ ({
+        type: 'root',
+        children: [
+          {type: 'raw', value: '<em>'},
+          {type: 'customLiteral', value: 'a'},
+          {type: 'raw', value: '</em>'}
+        ]
+      })
+    )
+
+    const result = await unified()
+      .use(rehypeRaw, {passThrough: ['customLiteral']})
+      .run(tree)
+
+    const head = result.children[0]
+    assert.ok(head.type === 'element')
+    assert.equal(head.tagName, 'em')
+    assert.deepEqual(head.children, [{type: 'customLiteral', value: 'a'}])
+  })
+
+  await t.test('should support `tagfilter`', async function () {
     const file = await unified()
       .use(remarkParse)
       .use(remarkRehype, {allowDangerousHtml: true})

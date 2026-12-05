@@ -13,7 +13,9 @@ const xoConfig = [
       'jsdoc/informative-docs': 'off',
       'jsdoc/require-asterisk-prefix': 'off',
       'jsdoc/require-returns-type': 'off',
+      'node-test/prefer-equality-assertion': 'off',
       'prefer-arrow-callback': 'off',
+      'unicorn/better-dom-traversing': 'off',
       'unicorn/no-array-sort': 'off',
       'unicorn/require-array-sort-compare': 'off',
       'unicorn/single-line-block-comment-style': 'off'
