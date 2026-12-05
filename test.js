@@ -25,7 +25,12 @@ test('rehypeRaw', async function (t) {
       .use(rehypeRaw)
       .use(function () {
         /**
+         * Check that there are no raw nodes.
+         *
          * @param {Root} root
+         *   Tree.
+         * @returns {undefined}
+         *   Nothing.
          */
         return function (root) {
           visit(root, 'raw', function () {

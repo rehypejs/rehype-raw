@@ -226,66 +226,66 @@ abide by its terms.
 
 <!-- Definitions -->
 
-[build-badge]: https://github.com/rehypejs/rehype-raw/workflows/main/badge.svg
+[api-options]: #options
 
-[build]: https://github.com/rehypejs/rehype-raw/actions
+[api-rehype-raw]: #unifieduserehyperaw-options
 
-[coverage-badge]: https://img.shields.io/codecov/c/github/rehypejs/rehype-raw.svg
-
-[coverage]: https://codecov.io/github/rehypejs/rehype-raw
-
-[downloads-badge]: https://img.shields.io/npm/dm/rehype-raw.svg
-
-[downloads]: https://www.npmjs.com/package/rehype-raw
-
-[size-badge]: https://img.shields.io/bundlejs/size/rehype-raw
-
-[size]: https://bundlejs.com/?q=rehype-raw
-
-[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
+[author]: https://wooorm.com
 
 [backers-badge]: https://opencollective.com/unified/backers/badge.svg
 
-[collective]: https://opencollective.com/unified
+[build]: https://github.com/rehypejs/rehype-raw/actions
 
-[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
+[build-badge]: https://github.com/rehypejs/rehype-raw/workflows/main/badge.svg
 
 [chat]: https://github.com/rehypejs/rehype/discussions
 
-[npm]: https://docs.npmjs.com/cli/install
+[chat-badge]: https://img.shields.io/badge/chat-discussions-success.svg
+
+[coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
+
+[collective]: https://opencollective.com/unified
+
+[contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
+
+[coverage]: https://codecov.io/github/rehypejs/rehype-raw
+
+[coverage-badge]: https://img.shields.io/codecov/c/github/rehypejs/rehype-raw.svg
+
+[downloads]: https://www.npmjs.com/package/rehype-raw
+
+[downloads-badge]: https://img.shields.io/npm/dm/rehype-raw.svg
 
 [esm]: https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c
 
 [esmsh]: https://esm.sh
 
-[health]: https://github.com/rehypejs/.github
-
-[contributing]: https://github.com/rehypejs/.github/blob/main/contributing.md
-
-[support]: https://github.com/rehypejs/.github/blob/main/support.md
-
-[coc]: https://github.com/rehypejs/.github/blob/main/code-of-conduct.md
-
-[license]: license
-
-[author]: https://wooorm.com
-
-[typescript]: https://www.typescriptlang.org
-
-[parse5]: https://github.com/inikulin/parse5
-
-[unified]: https://github.com/unifiedjs/unified
-
-[transformer]: https://github.com/unifiedjs/unified#transformer
-
 [hast]: https://github.com/syntax-tree/hast
 
 [hast-util-raw]: https://github.com/syntax-tree/hast-util-raw
+
+[health]: https://github.com/rehypejs/.github
+
+[license]: license
+
+[npm]: https://docs.npmjs.com/cli/install
+
+[parse5]: https://github.com/inikulin/parse5
 
 [rehype]: https://github.com/rehypejs/rehype
 
 [remark-rehype]: https://github.com/remarkjs/remark-rehype
 
-[api-options]: #options
+[size]: https://bundlejs.com/?q=rehype-raw
 
-[api-rehype-raw]: #unifieduserehyperaw-options
+[size-badge]: https://img.shields.io/bundlejs/size/rehype-raw
+
+[sponsors-badge]: https://opencollective.com/unified/sponsors/badge.svg
+
+[support]: https://github.com/rehypejs/.github/blob/main/support.md
+
+[transformer]: https://github.com/unifiedjs/unified#transformer
+
+[typescript]: https://www.typescriptlang.org
+
+[unified]: https://github.com/unifiedjs/unified
